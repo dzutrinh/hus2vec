@@ -1,0 +1,40 @@
+# Compiled class file
+*.class
+
+# Log file
+*.log
+
+# BlueJ files
+*.ctxt
+
+# Mobile Tools for Java (J2ME)
+.mtj.tmp/
+
+# Package Files #
+*.jar
+*.war
+*.nar
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
+hs_err_pid*
+replay_pid*
+
+# The datasets belong to the repository, except those built from Instacart, whose terms do not allow passing the data on
+!datasets/*.zip
+datasets/instacart*.zip
+
+# Original files and results of runs
+datasets/*/
+baselines/
+vectors/
+
+# Build output and Python environment
+out/
+.venv/
+__pycache__/
+
+.DS_Store

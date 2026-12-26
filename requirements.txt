@@ -1,0 +1,16 @@
+# Python side of HUS2Vec (learned embedding, evaluation, plots).
+# numpy/scipy/matplotlib are enough for the bundled backends; gensim and scikit-learn
+# reproduce the exact Doc2Vec(dm=0) model and LinearSVC classifier of Sqn2Vec.
+numpy>=1.26,<3
+scipy>=1.10
+matplotlib>=3.7
+gensim>=4.3.3
+scikit-learn>=1.3
+# baseline classifier of scripts/hus2vec_benchmark.py
+xgboost>=2.0
+# neural baseline CoLES (scripts/hus2vec_coles.py); nothing else needs it
+torch>=2.2
+# reads the Online Retail II workbook (scripts/online_retail2_to_hus2vec.py)
+openpyxl>=3.1
+# reads the R data files of dunnhumby The Complete Journey (scripts/dunnhumby_to_hus2vec.py)
+rdata>=0.11
