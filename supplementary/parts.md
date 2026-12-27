@@ -23,6 +23,22 @@ In the last three rows, the HUSPs are replaced by the patterns of Sqn2Vec, all u
 | HUSPs, utilities = 1 | 0.694 / 0.642 | **2**/24/0 | 0.702 / 0.681 | 0.522 / 0.394 | 0.756 / 0.725 |
 | Sqn2Vec patterns, utilities = 1 | 0.694 / 0.644 | **4**/21/1 | 0.693 / 0.672 | 0.527 / 0.410 | 0.757 / 0.725 |
 
+The next table names the datasets on which the difference is significant, with the difference in percentage points.
+
+| Representation | HUS2Vec more accurate | HUS2Vec less accurate |
+|:--|:--|:--|
+| without $f_s^V$ | TaFeng-Area (13.4) | none |
+| without $f_s^I$, $f_s^V$, $f_s^P$ | TaFeng-Area (13.0), aslbu (3.7), news (2.0), aslgt (1.7), TaFeng-Age (1.5), reuters (1.4), webkb (1.1), unix (1.0), Retail-Country (0.9) | none |
+| only $f_s^I$, $f_s^V$, $f_s^P$ | Instacart-Basket (6.1), SynthOrder (3.3), TaFeng-Repeat (3.2), Instacart-Return (2.5), Dunnhumby-Spend (2.3), Retail-Value (2.2), Retail-Repeat (2.1), Retail-Country (0.7), webkb (0.5) | none |
+| $f_s^I$, $f_s^P$ trained by PV-DBOW | news (0.4) | none |
+| without $U(s)$ | Instacart-Basket (6.9), TaFeng-Repeat (3.2), Retail-Value (2.5), Instacart-Return (2.5), Retail-Repeat (2.4), Dunnhumby-Spend (2.3) | none |
+| only $U(s)$ | news (64.2), aslgt (46.3), webkb (44.0), reuters (40.2), SynthOrder (37.5), Synth5 (36.3), Synth (35.6), pioneer (26.3), unix (25.0), aslbu (24.2), context (20.8), SynthHard (19.8), TaFeng-Area (13.8), skating (6.6), TaFeng-Age (5.6), Retail-Country (4.1) | TaFeng-Repeat (1.2) |
+| without $H(s)$ and $T(s)$ | SynthOrder (4.8), aslgt (1.2) | Retail-Value (1.3), TaFeng-Repeat (0.6) |
+| without patterns | SynthOrder (39.5), aslgt (8.8), Synth5 (1.5), webkb (1.3) | none |
+| Sqn2Vec patterns | TaFeng-Age (1.2) | none |
+| HUSPs, utilities = 1 | TaFeng-Area (13.3), Retail-Country (0.6) | none |
+| Sqn2Vec patterns, utilities = 1 | TaFeng-Area (14.3), Retail-Value (1.9), Retail-Repeat (1.3), SynthOrder (1.0) | Dunnhumby-Income (4.3) |
+
 ## Vector of the utility levels
 
 The vector $f_s^V$ is only used if it increases the accuracy on five folds of the training data, so the decision can differ between the ten splits. The table contains the datasets on which it was used at least once. On the other 14 datasets, it was not used in any split. The difference in accuracy is significant only on TaFeng-Area.
