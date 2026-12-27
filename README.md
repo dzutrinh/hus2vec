@@ -26,6 +26,7 @@ The folder [supplementary](supplementary/README.md) contains the results of the 
 | [Overview](supplementary/README.md) | Summary of the results, the methods and their settings, and the commands to repeat the experiments |
 | [Results](supplementary/results.md) | Accuracy, precision, recall and F1 of all methods on the 26 datasets |
 | [Thresholds](supplementary/elbow.md) | Curves of the elbow method and the selected minimum utility and minimum support |
+| [Statistics](supplementary/statistics.md) | Sources of the datasets, adjusted p-values, confidence intervals, results with other random seeds, HUSPs on new sequences |
 | [Datasets](supplementary/README.md#datasets) | One page per dataset with a description, all its results and its charts |
 
 ## License

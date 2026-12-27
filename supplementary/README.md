@@ -6,6 +6,7 @@ This folder contains the detailed results of the paper on HUS2Vec for each of th
 |:--|:--|
 | [Results](results.md) | Accuracy, precision, recall and F1 of all methods on all datasets |
 | [Thresholds](elbow.md) | Minimum utility of HUS2Vec and minimum support of Sqn2Vec, selected by the elbow method |
+| [Statistics](statistics.md) | Sources of the datasets, adjusted p-values, confidence intervals, results with other random seeds, HUSPs on new sequences |
 | [Datasets](#datasets) | One page per dataset |
 
 ## Overview
