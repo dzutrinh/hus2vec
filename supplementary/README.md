@@ -5,8 +5,10 @@ This folder contains the detailed results of the paper on HUS2Vec for each of th
 | Page | Content |
 |:--|:--|
 | [Results](results.md) | Accuracy, precision, recall and F1 of all methods on all datasets |
-| [Thresholds](elbow.md) | Minimum utility of HUS2Vec and minimum support of Sqn2Vec, selected by the elbow method |
-| [Statistics](statistics.md) | Sources of the datasets, adjusted p-values, confidence intervals, results with other random seeds, HUSPs on new sequences |
+| [Parts](parts.md) | Versions of HUS2Vec without single parts, use of the utility levels, Sqn2Vec trained on the HUSPs |
+| [New sequences](new_sequences.md) | Accuracy on sequences that were not used for training, HUSPs on these sequences |
+| [Thresholds](elbow.md) | Minimum utility of HUS2Vec and minimum support of Sqn2Vec, selected by the elbow method, comparison with a limit of 1,000 patterns |
+| [Statistics](statistics.md) | Sources of the datasets, adjusted p-values, confidence intervals, results with other random seeds |
 | [Datasets](#datasets) | One page per dataset |
 
 ## Overview

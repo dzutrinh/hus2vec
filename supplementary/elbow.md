@@ -48,3 +48,13 @@ python3 scripts/hus2vec_elbow.py --seq datasets/retail2_value.zip --support-floo
 ## Patterns of Sqn2Vec
 
 ![Number of patterns for every minimum support on all datasets](figures/elbow_sqn2vec.png)
+
+## Comparison with a limit of 1,000 patterns
+
+Instead of using the elbow method, one can also limit the number of patterns. To see how much the results depend on this choice, the experiments were repeated with at most 1,000 patterns. Starting from a high value, the threshold was multiplied by 0.8 as long as the next value gave no more than 1,000 patterns. The table contains the means over the 26 datasets. The accuracy and F1 of the three methods that use patterns change by less than 0.2 percentage points.
+
+| Method | Accuracy, elbow method | Accuracy, at most 1,000 patterns | F1, elbow method | F1, at most 1,000 patterns |
+|:--|--:|--:|--:|--:|
+| HUS2Vec | 0.698 | 0.698 | 0.645 | 0.645 |
+| Sqn2Vec-SIM | 0.659 | 0.658 | 0.604 | 0.603 |
+| Sqn2Vec-SEP | 0.650 | 0.649 | 0.584 | 0.583 |

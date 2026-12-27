@@ -191,22 +191,3 @@ No difference between seed 1 and another seed is significant on any dataset. The
 | Nine methods, without the development datasets, F1 | 0.032 | 0.055 | 0.029 | 0.040 |
 | Random Forest and XGBoost with U(s), 26 datasets, accuracy | 0.026 | 0.076 | 0.044 | 0.041 |
 | Random Forest and XGBoost with U(s), 26 datasets, F1 | 0.008 | 0.071 | 0.008 | 0.015 |
-
-## HUSPs on new sequences
-
-This comparison shows whether patterns with a high utility keep it on sequences that were not used for mining. In each split, the HUSPs and the patterns of Sqn2Vec were mined from the training sequences. The same number of both was then measured on the test sequences, namely the HUSPs with the highest utility and the patterns of Sqn2Vec with the highest support. The ratio is the median utility of the HUSPs divided by that of the patterns of Sqn2Vec. All values are means over the ten splits.
-
-| Dataset | Patterns of each kind | Ratio, training sequences | Ratio, test sequences | Range over the splits, test sequences |
-|:--|--:|--:|--:|--:|
-| [Retail-Repeat](datasets/Retail-Repeat.md) | 894 | 2.5 | 1.9 | 1.2 to 2.7 |
-| [Retail-Value](datasets/Retail-Value.md) | 929 | 2.5 | 1.8 | 1.2 to 2.5 |
-| [Dunnhumby-Spend](datasets/Dunnhumby-Spend.md) | 1,058 | 7.6 | 7.4 | 6.6 to 9.1 |
-| [TaFeng-Repeat](datasets/TaFeng-Repeat.md) | 39 | 1.9 | 1.9 | 1.7 to 2.2 |
-| [Retail-Country](datasets/Retail-Country.md) | 1,130 | 2.5 | 2.1 | 1.6 to 2.8 |
-| [TaFeng-Age](datasets/TaFeng-Age.md) | 90 | 1.8 | 1.8 | 1.7 to 2.1 |
-| [TaFeng-Area](datasets/TaFeng-Area.md) | 89 | 1.8 | 1.8 | 1.7 to 1.9 |
-| [Dunnhumby-Age](datasets/Dunnhumby-Age.md) | 1,156 | 8.5 | 7.8 | 5.0 to 9.9 |
-| [Dunnhumby-Income](datasets/Dunnhumby-Income.md) | 1,173 | 8.5 | 8.6 | 6.0 to 11.2 |
-| [Dunnhumby-Kids](datasets/Dunnhumby-Kids.md) | 1,146 | 8.4 | 9.3 | 7.7 to 11.9 |
-
-The ratio on the test sequences is larger than 1 in all 100 splits.

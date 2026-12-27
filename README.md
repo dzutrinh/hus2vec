@@ -25,8 +25,10 @@ The folder [supplementary](supplementary/README.md) contains the results of the 
 |---|---|
 | [Overview](supplementary/README.md) | Summary of the results, the methods and their settings, and the commands to repeat the experiments |
 | [Results](supplementary/results.md) | Accuracy, precision, recall and F1 of all methods on the 26 datasets |
+| [Parts](supplementary/parts.md) | Versions of HUS2Vec without single parts, use of the utility levels |
+| [New sequences](supplementary/new_sequences.md) | Accuracy on sequences that were not used for training, HUSPs on these sequences |
 | [Thresholds](supplementary/elbow.md) | Curves of the elbow method and the selected minimum utility and minimum support |
-| [Statistics](supplementary/statistics.md) | Sources of the datasets, adjusted p-values, confidence intervals, results with other random seeds, HUSPs on new sequences |
+| [Statistics](supplementary/statistics.md) | Sources of the datasets, adjusted p-values, confidence intervals, results with other random seeds |
 | [Datasets](supplementary/README.md#datasets) | One page per dataset with a description, all its results and its charts |
 
 ## License
